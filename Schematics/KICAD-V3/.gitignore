@@ -1,0 +1,14 @@
+# KiCad automatic backup folders and backup files
+*-backups/
+*-bak
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+
+# KiCad lock files, cache, and local UI state
+*.lck
+~*.lck
+fp-info-cache
+*.kicad_prl
