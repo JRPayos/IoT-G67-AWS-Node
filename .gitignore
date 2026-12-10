@@ -1,0 +1,5 @@
+# Ignore .txt files (e.g., backup sketches with hardcoded credentials)
+*.txt
+
+# Ignore private credentials files (use secrets.h.example as template)
+secrets.h
