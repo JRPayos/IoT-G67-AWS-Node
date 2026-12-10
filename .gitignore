@@ -3,3 +3,12 @@
 
 # Ignore private credentials files (use secrets.h.example as template)
 secrets.h
+
+# Ignore environment files (use .env.example as template)
+.env
+.env.*
+!.env.example
+
+# Ignore agent instruction files
+AGENTS.md
+agents.md
